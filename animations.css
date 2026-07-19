@@ -1,0 +1,34 @@
+/* Smooth hover animations for the ticket cards */
+.price-card {
+  transition: transform .28s ease, box-shadow .28s ease, background-color .28s ease, border-color .28s ease, color .28s ease;
+}
+
+.outline-button {
+  transition: background-color .25s ease, color .25s ease, transform .25s ease;
+}
+
+.price-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--blue);
+  background: #f2f6ff;
+  box-shadow: 0 13px 25px #1557f52b;
+}
+
+.price-card:hover .plan { color: var(--blue); }
+
+.price-card:hover .outline-button {
+  background: var(--blue);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.featured:hover {
+  background: radial-gradient(circle at 50% 0, #2769a7, #092544 73%);
+  border-color: #56a0ff;
+  box-shadow: 0 14px 28px #0a376a80;
+}
+
+.featured:hover .button {
+  background: linear-gradient(135deg, #4b8cff, #1a54ef);
+  transform: translateY(-2px);
+}
